@@ -1,23 +1,33 @@
-Welcome to the JuegoPoo wiki!
-CREANDO UN VIDEOJUEGO
+BIENVENIDO A NUESTRO JUEGO!!!
+
+CREANDO UN VIDEOJUEGO:
+
 Posteado por Andrés Salazar, Andrés Mera, Yesid Obando, Juan Esteban Yepes.
+
 Introducción
+
 Un videojuego, o juego de vídeo es un juego electrónico en el que una o más personas interactúan por medio de un controlador, con un dispositivo que muestra imágenes de vídeo.​ Este dispositivo electrónico, conocido genéricamente como plataforma, puede ser una computadora, una máquina de arcade, una videoconsola o un dispositivo portátil, como por ejemplo un teléfono móvil, teléfono inteligente o tableta. Al dispositivo de entrada, usado para manipular un videojuego se le conoce como controlador o mando, y varía dependiendo de la plataforma. Por ejemplo, un controlador podría únicamente consistir de un botón y una palanca de mando o joystick, mientras otro podría presentar una docena de botones y una o más palancas, lo que llamamos mando... Comencemos
+El juego se centrará en la aventura y exploración espacial, en un futuro en guerra por la búsqueda de la supervivencia, el juego se desarrollará bajo los parámetros del 2D con un estilo arcade, el juego consta de 5 niveles que a su vez contiene otros escenarios que el jugador tendrá que superar para avanzar al siguiente, estos constan de diferentes escenarios y ambientaciones en un universo devastado por la guerra y que sucede a la posterior destrucción del planeta tierra.
 
 Idea general para hacer un videojuego
 Primero que nada empezamos con una lluvia de ideas, para poner los gustos e intereses del equipo, claramente nuestras ideas eran fantásticas, queríamos crear muchos tipos de juegos, cada uno diferente del otro. Pero realmente no teníamos el tiempo ni la manera de cómo hacerlo, por eso nos decidimos por la idea más viable en ese momento, la cual estaba ambientada en un mundo Espacial y el personaje principal era una nave de guerra de esas típicas películas del espacio.
 
 Herramientas de trabajo
+
 Qué herramientas usar para construirlo:
 
 1) Plataforma o entorno de desarrollo
-En este caso optamos por usar Unity solo por gusto.
+En este caso optamos por usar Unity, El desarrollo y progresión del juego es netamente original basado únicamente en el concepto de otros juegos previos, usando todo lo dispuesto por el motor gráfico Unity.
 
 2) Conocimientos previos
 Para realizar un videojuego necesitamos tener conocimientos de algoritmos, Vectores y POO, debido a que esta es la forma en cómo funcionan los videojuegos
 
 3) Tener una idea clara
 Ya despues de decidir qué era lo que queríamos hacer, teníamos que investigar más sobre el tema y sacar ideas al respecto para poder profundizar... un juego no solo se crea por queriendo hacerlo.
+
+Menú Principal
+Para crear el Menú inicial se busca que tenga la cantidad de opciones necesarias para un videojuego, tales como la opcion de salir, iniciar, controles etc.
+![Interfaz](https://user-images.githubusercontent.com/101366317/157767846-0086a798-59dd-4105-9ec2-88915b2ffa59.jpeg)
 
 Creación del primer escenario
 Para poder iniciar con el videojuego necesitamos crear el espacio en el cual va iniciar cada interacción, para ello realizamos este mapa(imagen 1). este primer espacio se crea para ayudarnos con la idealización del video juego y de esta manera poder continuar con el trabajo.
@@ -35,4 +45,5 @@ Para esté videojuego se buscó un tipo de batalla entre una nave y aliens por l
 Nave
 La nave tiene un diseño inspirado en otras naves espaciales de guerra que podemos observar en grandes películas como Star Wars, Interestelar o Star Trek. 
 ![ComandosNave](https://user-images.githubusercontent.com/101366317/157766754-bd7536c0-b64d-47b9-9754-1e1d28d190c1.jpeg)
+
 
