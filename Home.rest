@@ -1,0 +1,24 @@
+Welcome to the JuegoPoo wiki!
+CREANDO UN VIDEOJUEGO
+Posteado por Andrés Salazar, Andrés Mera, Yesid Obando, Juan Esteban Yepes.
+Introducción
+Un videojuego, o juego de vídeo es un juego electrónico en el que una o más personas interactúan por medio de un controlador, con un dispositivo que muestra imágenes de vídeo.​ Este dispositivo electrónico, conocido genéricamente como plataforma, puede ser una computadora, una máquina de arcade, una videoconsola o un dispositivo portátil, como por ejemplo un teléfono móvil, teléfono inteligente o tableta. Al dispositivo de entrada, usado para manipular un videojuego se le conoce como controlador o mando, y varía dependiendo de la plataforma. Por ejemplo, un controlador podría únicamente consistir de un botón y una palanca de mando o joystick, mientras otro podría presentar una docena de botones y una o más palancas, lo que llamamos mando... Comencemos
+
+Idea general para hacer un videojuego
+Primero que nada empezamos con una lluvia de ideas, para poner los gustos e intereses del equipo, claramente nuestras ideas eran fantásticas, queríamos crear muchos tipos de juegos, cada uno diferente del otro. Pero realmente no teníamos el tiempo ni la manera de cómo hacerlo, por eso nos decidimos por la idea más viable en ese momento, la cual estaba ambientada en un mundo Espacial y el personaje principal era una nave de guerra de esas típicas películas del espacio.
+
+Herramientas de trabajo
+Qué herramientas usar para construirlo:
+
+1) Plataforma o entorno de desarrollo
+En este caso optamos por usar Unity solo por gusto.
+
+2) Conocimientos previos
+Para realizar un videojuego necesitamos tener conocimientos de algoritmos, Vectores y POO, debido a que esta es la forma en cómo funcionan los videojuegos
+
+3) Tener una idea clara
+Ya despues de decidir qué era lo que queríamos hacer, teníamos que investigar más sobre el tema y sacar ideas al respecto para poder profundizar... un juego no solo se crea por queriendo hacerlo.
+
+Creación del primer escenario
+Para poder iniciar con la construcción del videojuego necesitamos tener una base en dónde trabajar, para ello realizamos el mapa. Inicialmente se elabora uno pequeño para ir dándole forma al campo y darnos cuenta cómo irían los objetos, luego ya podemos modificarlo y ubicar todo a nuestro gusto. Como en nuestro caso se trata de un juego en 2D y es un poco sencillo, no utilizamos código para construirlo, sino que recurrimos a descargar un paquete llamado “Pixel Adventure” de primera y segunda parte, de la “Asset Store” de Unity.
+![WhatsApp Image 2022-03-10 at 5 23 47 PM](https://user-images.githubusercontent.com/101366317/157765210-a64bf64b-a126-4b15-9cfc-064585a9bc80.jpeg)
