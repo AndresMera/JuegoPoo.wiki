@@ -21,18 +21,18 @@ Ya despues de decidir qué era lo que queríamos hacer, teníamos que investigar
 
 Creación del primer escenario
 Para poder iniciar con el videojuego necesitamos crear el espacio en el cual va iniciar cada interacción, para ello realizamos este mapa(imagen 1). este primer espacio se crea para ayudarnos con la idealización del video juego y de esta manera poder continuar con el trabajo.
-![WhatsApp Image 2022-03-10 at 5 23 47 PM](https://user-images.githubusercontent.com/101366317/157765210-a64bf64b-a126-4b15-9cfc-064585a9bc80.jpeg)(imagen 1)
+![PrimerEspacio](https://user-images.githubusercontent.com/101366317/157765210-a64bf64b-a126-4b15-9cfc-064585a9bc80.jpeg)(imagen 1)
 
 Visualización más reciente
 cada trabajo desde un comienzo se planeo para darle la mejor forma posible y de este modo tener una interfaz agradable.
-![WhatsApp Image 2022-03-10 at 5 23 47 PM (1)](https://user-images.githubusercontent.com/101366317/157766079-319dfaac-ff18-4b56-ad8b-4b13f3301318.jpeg)
+![NuevaInterfaz](https://user-images.githubusercontent.com/101366317/157766079-319dfaac-ff18-4b56-ad8b-4b13f3301318.jpeg)
 
 Enemigos
 Para esté videojuego se buscó un tipo de batalla entre una nave y aliens por lo cual estos últimos se convirtieron en los enemigos a derrotar y se empezó a programar cada pequeño detalle de los mismos. ya sea en movimientos, ataques, aparición e interacción en el campo de batalla.
-![WhatsApp Image 2022-03-10 at 5 23 48 PM](https://user-images.githubusercontent.com/101366317/157766407-adcca462-3b5f-4e73-9240-9332da2d9db3.jpeg)
-![WhatsApp Image 2022-03-10 at 5 23 48 PM (1)](https://user-images.githubusercontent.com/101366317/157766422-47a2c9fd-8a14-43b0-992e-c2f5c821915e.jpeg)
+![ComandosEnemy](https://user-images.githubusercontent.com/101366317/157766407-adcca462-3b5f-4e73-9240-9332da2d9db3.jpeg)
+![ComandosEnemy2](https://user-images.githubusercontent.com/101366317/157766422-47a2c9fd-8a14-43b0-992e-c2f5c821915e.jpeg)
 
 Nave
 La nave tiene un diseño inspirado en otras naves espaciales de guerra que podemos observar en grandes películas como Star Wars, Interestelar o Star Trek. 
-![WhatsApp Image 2022-03-10 at 5 23 48 PM (2)](https://user-images.githubusercontent.com/101366317/157766754-bd7536c0-b64d-47b9-9754-1e1d28d190c1.jpeg)
+![ComandosNave](https://user-images.githubusercontent.com/101366317/157766754-bd7536c0-b64d-47b9-9754-1e1d28d190c1.jpeg)
 
