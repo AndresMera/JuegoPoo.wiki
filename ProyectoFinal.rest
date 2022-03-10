@@ -7,6 +7,7 @@ Posteado por Andrés Salazar, Andrés Mera, Yesid Obando, Juan Esteban Yepes.
 Introducción
 
 Un videojuego, o juego de vídeo es un juego electrónico en el que una o más personas interactúan por medio de un controlador, con un dispositivo que muestra imágenes de vídeo.​ Este dispositivo electrónico, conocido genéricamente como plataforma, puede ser una computadora, una máquina de arcade, una videoconsola o un dispositivo portátil, como por ejemplo un teléfono móvil, teléfono inteligente o tableta. Al dispositivo de entrada, usado para manipular un videojuego se le conoce como controlador o mando, y varía dependiendo de la plataforma. Por ejemplo, un controlador podría únicamente consistir de un botón y una palanca de mando o joystick, mientras otro podría presentar una docena de botones y una o más palancas, lo que llamamos mando... Comencemos
+
 El juego se centrará en la aventura y exploración espacial, en un futuro en guerra por la búsqueda de la supervivencia, el juego se desarrollará bajo los parámetros del 2D con un estilo arcade, el juego consta de 5 niveles que a su vez contiene otros escenarios que el jugador tendrá que superar para avanzar al siguiente, estos constan de diferentes escenarios y ambientaciones en un universo devastado por la guerra y que sucede a la posterior destrucción del planeta tierra.
 
 Idea general para hacer un videojuego
